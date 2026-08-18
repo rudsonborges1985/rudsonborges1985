@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**rudsonborges1985/rudsonborges1985** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá! Eu sou o Rudson 👋
 
-Here are some ideas to get you started:
+Estou dando meus primeiros passos na programação e aprendendo desenvolvimento de software na prática.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Atualmente estudando
+
+- 🐍 Python
+- 🗄️ SQL
+- 💻 Desenvolvimento de aplicações
+- 🔧 Git e GitHub
+
+🚀 Meus primeiros projetos
+
+Estou começando a construir meus primeiros projetos para colocar em prática o que estou aprendendo.
+
+Meu objetivo é evoluir gradualmente, saindo dos exercícios básicos para projetos cada vez mais completos.
+
+📈 Minha jornada
+
+Este perfil registra minha evolução na programação: erros, aprendizados, estudos e projetos.
+
+Ainda estou no começo, mas cada repositório representa mais um passo.
+
+---
+
+Primeiros passos hoje. Projetos maiores amanhã.
